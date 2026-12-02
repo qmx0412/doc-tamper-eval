@@ -1,0 +1,23 @@
+# 环境
+.venv/
+_dl/
+.pipcache/
+__pycache__/
+*.pyc
+
+# 数据与权重（体积大 + 许可限制，禁止再分发）
+data/
+weights/
+
+# 中间产物
+outputs/*.npz
+outputs/*.log
+outputs/*.raw.csv
+outputs/run_*
+runs/
+
+# 系统文件
+.DS_Store
+
+# 论文 PDF（体积大，可重新下载）
+papers/*/*.pdf

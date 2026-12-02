@@ -1,0 +1,158 @@
+{
+  "n": 2000,
+  "base_miss_rate": 0.215,
+  "route_model": {
+    "features": [
+      "score_max",
+      "score_mean",
+      "pred_area_frac",
+      "pred_components",
+      "pred_max_comp_frac",
+      "q_last",
+      "lapvar",
+      "edge_mean"
+    ],
+    "auc": 0.9628,
+    "pr_auc": 0.9354,
+    "tree": "|--- score_max <= 0.704\n|   |--- score_max <= 0.640\n|   |   |--- score_max <= 0.560\n|   |   |   |--- class: 1\n|   |   |--- score_max >  0.560\n|   |   |   |--- class: 1\n|   |--- score_max >  0.640\n|   |   |--- class: 1\n|--- score_max >  0.704\n|   |--- score_max <= 0.893\n|   |   |--- score_mean <= 0.094\n|   |   |   |--- class: 0\n|   |   |--- score_mean >  0.094\n|   |   |   |--- class: 0\n|   |--- score_max >  0.893\n|   |   |--- q_last <= 86.500\n|   |   |   |--- class: 0\n|   |   |--- q_last >  86.500\n|   |   |   |--- class: 0\n",
+    "leaves": [
+      {
+        "leaf": 3,
+        "n": 296,
+        "coverage": 0.148,
+        "miss_rate": 1.0
+      },
+      {
+        "leaf": 4,
+        "n": 40,
+        "coverage": 0.02,
+        "miss_rate": 0.875
+      },
+      {
+        "leaf": 5,
+        "n": 44,
+        "coverage": 0.022,
+        "miss_rate": 0.5682
+      },
+      {
+        "leaf": 9,
+        "n": 79,
+        "coverage": 0.0395,
+        "miss_rate": 0.4051
+      },
+      {
+        "leaf": 8,
+        "n": 45,
+        "coverage": 0.0225,
+        "miss_rate": 0.1556
+      },
+      {
+        "leaf": 11,
+        "n": 653,
+        "coverage": 0.3265,
+        "miss_rate": 0.0413
+      },
+      {
+        "leaf": 12,
+        "n": 843,
+        "coverage": 0.4215,
+        "miss_rate": 0.0095
+      }
+    ]
+  },
+  "image_only_model": {
+    "features": [
+      "lapvar",
+      "edge_mean",
+      "q_last"
+    ],
+    "auc": 0.5625,
+    "pr_auc": 0.2532,
+    "tree": "|--- q_last <= 87.500\n|   |--- edge_mean <= 13.224\n|   |   |--- class: 0\n|   |--- edge_mean >  13.224\n|   |   |--- class: 0\n|--- q_last >  87.500\n|   |--- edge_mean <= 5.183\n|   |   |--- class: 0\n|   |--- edge_mean >  5.183\n|   |   |--- class: 0\n",
+    "leaves": [
+      {
+        "leaf": 3,
+        "n": 635,
+        "coverage": 0.3175,
+        "miss_rate": 0.3087
+      },
+      {
+        "leaf": 2,
+        "n": 383,
+        "coverage": 0.1915,
+        "miss_rate": 0.2167
+      },
+      {
+        "leaf": 6,
+        "n": 911,
+        "coverage": 0.4555,
+        "miss_rate": 0.1647
+      },
+      {
+        "leaf": 5,
+        "n": 71,
+        "coverage": 0.0355,
+        "miss_rate": 0.0141
+      }
+    ]
+  },
+  "model_only_model": {
+    "features": [
+      "score_max",
+      "score_mean",
+      "pred_area_frac",
+      "pred_components",
+      "pred_max_comp_frac"
+    ],
+    "auc": 0.9654,
+    "pr_auc": 0.9397
+  },
+  "rules": [
+    {
+      "rule": "score_max < 0.50",
+      "n": 264,
+      "coverage": 0.132,
+      "miss_rate": 1.0
+    },
+    {
+      "rule": "0.50 ≤ score_max < 0.70",
+      "n": 115,
+      "coverage": 0.0575,
+      "miss_rate": 0.7913
+    },
+    {
+      "rule": "预测篡改面积 < 0.1%",
+      "n": 353,
+      "coverage": 0.1765,
+      "miss_rate": 0.9008
+    },
+    {
+      "rule": "score_max < 0.70 且 预测面积 < 0.1%",
+      "n": 322,
+      "coverage": 0.161,
+      "miss_rate": 0.9845
+    }
+  ],
+  "gt_area": [
+    {
+      "bin": "tiny <0.3%",
+      "n": 410,
+      "miss_rate": 0.4707
+    },
+    {
+      "bin": "small 0.3-1%",
+      "n": 805,
+      "miss_rate": 0.2149
+    },
+    {
+      "bin": "medium 1-3%",
+      "n": 599,
+      "miss_rate": 0.1035
+    },
+    {
+      "bin": "large >3%",
+      "n": 186,
+      "miss_rate": 0.0108
+    }
+  ]
+}

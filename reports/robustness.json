@@ -1,0 +1,37 @@
+{
+  "none": {
+    "n": 100,
+    "mean_score": 0.8038,
+    "img_recall": 0.87,
+    "px_recall": 0.7102,
+    "iou": 0.6761
+  },
+  "jpeg50": {
+    "n": 100,
+    "mean_score": 0.4196,
+    "img_recall": 0.34,
+    "px_recall": 0.1439,
+    "iou": 0.139
+  },
+  "scale50": {
+    "n": 100,
+    "mean_score": 0.4142,
+    "img_recall": 0.34,
+    "px_recall": 0.1521,
+    "iou": 0.1398
+  },
+  "blur": {
+    "n": 100,
+    "mean_score": 0.6969,
+    "img_recall": 0.73,
+    "px_recall": 0.2158,
+    "iou": 0.075
+  },
+  "noise": {
+    "n": 100,
+    "mean_score": 0.4681,
+    "img_recall": 0.4,
+    "px_recall": 0.1265,
+    "iou": 0.1186
+  }
+}

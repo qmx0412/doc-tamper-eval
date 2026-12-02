@@ -1,0 +1,82 @@
+{
+  "n_images": 2000,
+  "n_pos_px": 6476853,
+  "n_neg_px": 517811136,
+  "pixel_auc": 0.9702,
+  "curve": [
+    {
+      "clean_fp_target": 0.0001,
+      "threshold": 0.8425,
+      "clean_fp": 0.000102,
+      "tamper_recall": 0.6993
+    },
+    {
+      "clean_fp_target": 0.0005,
+      "threshold": 0.5875,
+      "clean_fp": 0.0005,
+      "tamper_recall": 0.8025
+    },
+    {
+      "clean_fp_target": 0.001,
+      "threshold": 0.4325,
+      "clean_fp": 0.001018,
+      "tamper_recall": 0.8394
+    },
+    {
+      "clean_fp_target": 0.002,
+      "threshold": 0.2875,
+      "clean_fp": 0.002037,
+      "tamper_recall": 0.8714
+    },
+    {
+      "clean_fp_target": 0.005,
+      "threshold": 0.1625,
+      "clean_fp": 0.005172,
+      "tamper_recall": 0.9079
+    },
+    {
+      "clean_fp_target": 0.01,
+      "threshold": 0.1125,
+      "clean_fp": 0.01023,
+      "tamper_recall": 0.9298
+    },
+    {
+      "clean_fp_target": 0.02,
+      "threshold": 0.0925,
+      "clean_fp": 0.999993,
+      "tamper_recall": 1.0
+    },
+    {
+      "clean_fp_target": 0.05,
+      "threshold": 0.0925,
+      "clean_fp": 0.999993,
+      "tamper_recall": 1.0
+    }
+  ],
+  "policies": {
+    "安全优先": {
+      "reject_threshold": 0.5875,
+      "review_low_threshold": 0.0925,
+      "clean_auto_reject_rate": 0.0005,
+      "tamper_auto_reject_rate": 0.8025,
+      "review_area_median": 0.99466,
+      "review_area_p90": 1.0
+    },
+    "平衡": {
+      "reject_threshold": 0.2875,
+      "review_low_threshold": 0.0925,
+      "clean_auto_reject_rate": 0.002037,
+      "tamper_auto_reject_rate": 0.8714,
+      "review_area_median": 0.99227,
+      "review_area_p90": 0.99909
+    },
+    "体验优先": {
+      "reject_threshold": 0.1625,
+      "review_low_threshold": 0.0925,
+      "clean_auto_reject_rate": 0.005172,
+      "tamper_auto_reject_rate": 0.9079,
+      "review_area_median": 0.98951,
+      "review_area_p90": 0.99765
+    }
+  }
+}

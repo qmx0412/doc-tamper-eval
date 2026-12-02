@@ -1,0 +1,101 @@
+{
+  "n_30k": 30000,
+  "n_labeled": 2000,
+  "difficulty_model_auc_cv": 0.9768,
+  "top10": {
+    "n": 3000,
+    "share_of_all": 0.1,
+    "threshold_difficulty": 0.9992,
+    "type_mix": {
+      "CM": 0.8097,
+      "SP": 0.1277,
+      "GE": 0.0627
+    },
+    "area_mix": {
+      "tiny": 0.5913,
+      "small": 0.3443,
+      "medium": 0.0597,
+      "large": 0.0047
+    },
+    "quality_mix": {
+      "mid": 0.3683,
+      "high": 0.3647,
+      "low": 0.267
+    },
+    "actual_miss_rate_on_2k": 1.0,
+    "rest_miss_rate_on_2k": 0.1326,
+    "lift": 7.54,
+    "capture_rate_of_all_misses": 0.4419
+  },
+  "clusters": [
+    {
+      "cluster": 3,
+      "n": 4642,
+      "share": 0.1547,
+      "mean_area_frac": 0.00356,
+      "mean_score": 0.3133,
+      "mean_lapvar": 1060.3,
+      "type_mix": {
+        "CM": 0.796,
+        "SP": 0.139,
+        "GE": 0.065
+      },
+      "actual_miss_rate_on_2k": 0.9934
+    },
+    {
+      "cluster": 4,
+      "n": 5801,
+      "share": 0.1934,
+      "mean_area_frac": 0.00887,
+      "mean_score": 0.8724,
+      "mean_lapvar": 2635.5,
+      "type_mix": {
+        "CM": 0.585,
+        "SP": 0.297,
+        "GE": 0.118
+      },
+      "actual_miss_rate_on_2k": 0.1289
+    },
+    {
+      "cluster": 0,
+      "n": 14545,
+      "share": 0.4848,
+      "mean_area_frac": 0.00758,
+      "mean_score": 0.8897,
+      "mean_lapvar": 555.4,
+      "type_mix": {
+        "CM": 0.509,
+        "GE": 0.317,
+        "SP": 0.174
+      },
+      "actual_miss_rate_on_2k": 0.0761
+    },
+    {
+      "cluster": 1,
+      "n": 4200,
+      "share": 0.14,
+      "mean_area_frac": 0.03168,
+      "mean_score": 0.9111,
+      "mean_lapvar": 601.5,
+      "type_mix": {
+        "GE": 0.872,
+        "CM": 0.105,
+        "SP": 0.023
+      },
+      "actual_miss_rate_on_2k": 0.0151
+    },
+    {
+      "cluster": 2,
+      "n": 812,
+      "share": 0.0271,
+      "mean_area_frac": 0.07453,
+      "mean_score": 0.9128,
+      "mean_lapvar": 541.7,
+      "type_mix": {
+        "GE": 0.922,
+        "CM": 0.078
+      },
+      "actual_miss_rate_on_2k": 0.0
+    }
+  ]
+}
